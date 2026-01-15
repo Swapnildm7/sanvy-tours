@@ -457,7 +457,7 @@ const Services = () => {
             >
               {/* Image Container */}
               <div className="absolute inset-0 h-full w-full">
-                <div className="absolute inset-0 bg-slate-900/40 group-hover:bg-slate-900/30 transition-colors z-10" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10 opacity-90 transition-opacity" />
                 <img
                   src={service.bgImage}
                   alt={service.title}
